@@ -11,5 +11,5 @@
 然后`control + q`激活控制台，按下面的字母切换窗口  
 h左 j下 k上 l左  
 `control + d` 关闭当前窗口  
-`control + c` 切换窗口
+`control + c` 切换窗口  
 `control + q + [` 进入查看模式,之后就像vim一样操作,此操作会阻断,正式环境最好别用
