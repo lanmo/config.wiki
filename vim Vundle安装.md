@@ -1,6 +1,7 @@
 Welcome to the config wiki！
 ***  
 安装vim插件 Vundle  
+`git clone https://github.com/gmarik/vundle.git ~/.vim/bundle/vundle`
 `git clone git@github.com:lanmo/config.git`  
 然后将vimrc复制到home目录下，命令  
 `cp vimrc .vimrc`  
