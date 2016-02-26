@@ -11,4 +11,4 @@ mac:sudo brew install ack-grep
  2.在终端命令下输入ack-grep 想要搜索的字符串  
 
 ####vim的使用
-![vim使用](file:/Users/yangnan/Documents/vim.png)![adw](file:///Users/yangnan/Documents/vim.png)
+![vim使用](file:/Users/yangnan/Documents/vim.png)
