@@ -1,2 +1,3 @@
 ####python pip工具安装
->ubuntu:apt-get install python-pip
+>ubuntu:sudo apt-get install python-pip  
+centos:sudo yum install python-pip
