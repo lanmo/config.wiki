@@ -4,4 +4,8 @@ centos:sudo yum install python-pip
 使用说明:sudo pip install xxx
 
 ####ack-grep安装
->
+> ubuntu:sudo apt-get install ack-grep
+mac:sudo brew install   
+使用说明：
+ 1.进入某个目录，输入vim进入后输入:Ack 想要搜索的字符串
+ 2.在终端命令下输入ack-grep 想要搜索的字符串
